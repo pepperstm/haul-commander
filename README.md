@@ -56,3 +56,7 @@ go test ./...
 GOOS=windows GOARCH=amd64 go build -trimpath -ldflags "-s -w" -o HaulCommanderSetup.exe .
 GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -ldflags "-s -w" -o haulcommander-setup .
 ```
+
+## Licence
+
+The software here and the print files on Printables are licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0). You can use, share and adapt them if you give credit and do not use them commercially. The full terms are in [LICENSE](LICENSE).
