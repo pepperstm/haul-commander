@@ -40,6 +40,24 @@ Haul Commander Setup assigns every default key for you.
    - **Linux (64-bit PC):** run `chmod +x haulcommander-setup`, then `./haulcommander-setup`. It finds the Linux game and the Windows game run through Proton.
 4. Choose your model, game and profile, then **Assign the default keys**.
 
+### Debian and Arch packages
+
+On a 64-bit Linux PC you can install a package instead of using the zip in step 3. Download the one for your system, then run the command in the folder you saved it to:
+
+- **Debian, Ubuntu, Mint:** [haulcommander-setup_1.0-1_amd64.deb](https://github.com/pepperstm/haul-commander/releases/download/v1.0/haulcommander-setup_1.0-1_amd64.deb)
+
+  ```sh
+  sudo apt install ./haulcommander-setup_1.0-1_amd64.deb
+  ```
+
+- **Arch, Manjaro:** [haulcommander-setup-1.0-1-x86_64.pkg.tar.zst](https://github.com/pepperstm/haul-commander/releases/download/v1.0/haulcommander-setup-1.0-1-x86_64.pkg.tar.zst)
+
+  ```sh
+  sudo pacman -U haulcommander-setup-1.0-1-x86_64.pkg.tar.zst
+  ```
+
+Then open **Haul Commander Setup** from your app menu, or run `haulcommander-setup` in a terminal.
+
 Your wheel, pedals and keyboard keys stay as they are. The program works offline, changes only the game's controls file, and makes a backup first. To undo everything, run it again and choose **Put back the controls**.
 
 ## Status
