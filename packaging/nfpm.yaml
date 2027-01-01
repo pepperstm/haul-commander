@@ -1,0 +1,36 @@
+# Describes the Debian (.deb) and Arch (.pkg.tar.zst) packages.
+# Built by .github/workflows/linux-packages.yml with nfpm, from the repository root.
+name: haulcommander-setup
+arch: amd64
+platform: linux
+version: ${VERSION}
+version_schema: none
+release: 1
+section: games
+priority: optional
+maintainer: Graham Barber <1476185+pepperstm@users.noreply.github.com>
+description: |
+  Key setup for the Haul Commander button boxes
+  Assigns the keys of a Haul Commander in Euro Truck Simulator 2
+  and American Truck Simulator.
+homepage: https://github.com/pepperstm/haul-commander
+license: CC-BY-NC-4.0
+contents:
+  - src: build/haulcommander-setup
+    dst: /usr/bin/haulcommander-setup
+    file_info:
+      mode: 0755
+  - src: packaging/haulcommander-setup.desktop
+    dst: /usr/share/applications/haulcommander-setup.desktop
+    file_info:
+      mode: 0644
+  - src: LICENSE
+    dst: /usr/share/doc/haulcommander-setup/copyright
+    packager: deb
+    file_info:
+      mode: 0644
+  - src: LICENSE
+    dst: /usr/share/licenses/haulcommander-setup/LICENSE
+    packager: archlinux
+    file_info:
+      mode: 0644

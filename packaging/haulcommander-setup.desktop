@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Haul Commander Setup
+Comment=Assign the keys of a Haul Commander in ETS2 and ATS
+Exec=haulcommander-setup
+Icon=input-gaming
+Terminal=true
+Categories=Settings;HardwareSettings;
